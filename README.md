@@ -1,1 +1,1 @@
-# crystald-fiedl-theory
+# crystal-field-theory
