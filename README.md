@@ -2,7 +2,7 @@
 
 An open educational resource for university-level inorganic chemistry. It lets students explore crystal field splitting, electron occupation, crystal field stabilization energy (CFSE), spin-only magnetic moments, d orbitals in 3D, and the absorption spectrum and color of transition metal complexes. The interface is bilingual (Spanish / English).
 
-**Use it online:** https://[your-github-username].github.io/[repository-name]/
+**Use it online:** https://inorganicchemistryphd.github.io/crystal-field-theory/
 
 ## Features
 
