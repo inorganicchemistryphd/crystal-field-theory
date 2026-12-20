@@ -4,7 +4,7 @@
   "description": "Open educational resource (self-contained bilingual Spanish/English HTML application) for visualizing crystal field splitting, electron occupation, crystal field stabilization energy, spin-only magnetic moments, real d orbitals in 3D, and the absorption spectrum and color of transition metal complexes in octahedral, tetrahedral, square planar and square pyramidal geometries. Generated with AI assistance and reviewed by a teacher.",
   "creators": [
     {
-      "name": "Martín Usero, Francisco José",
+      "name": "Martín Usero, Francisco José"
     }
   ],
   "keywords": [
@@ -16,6 +16,6 @@
     "interactive simulation"
   ],
   "license": "mit",
-  "language": "eng; spa",
+  "language": "eng",
   "access_right": "open"
 }
