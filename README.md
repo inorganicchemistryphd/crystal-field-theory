@@ -27,4 +27,4 @@ Released under the MIT License. See the `LICENSE` file.
 
 ## How to cite
 
-Martín Usero, F. J. (2026). *Interactive Crystal Field Theory (CFT) Simulator* (v1.0.1) [Software]. Zenodo. https://doi.org/[DOI-after-first-release]](https://doi.org/10.5281/zenodo.25450910)
+Martín Usero, F. J. (2026). *Interactive Crystal Field Theory (CFT) Simulator* (v1.0.1) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25450910
